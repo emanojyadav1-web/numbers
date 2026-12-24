@@ -1,0 +1,11 @@
+this is a repo of numbers and am creating abc.txt file inside it.
+now i'll create a feature branch and do changes and create pull request and merge with the main branch 
+the steps are 
+*git clone
+*git checkout -b (to create new branch)
+now click on the the repo to create any files or folder and save it 
+*git add (add that file from working directory to staging area or just to add all the changes click git add .)
+*git commit -m " "
+*git push
+*git checkout main
+*git pull
